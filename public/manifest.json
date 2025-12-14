@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "RemindMe Pro",
+  "version": "1.0",
+  "description": "Smart recurring reminders with alert notifications",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "offscreen",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
